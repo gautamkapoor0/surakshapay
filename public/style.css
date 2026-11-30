@@ -1,0 +1,31 @@
+:root { --bg:#fffaf0; --ink:#1b1b1b; --g:#1f8a3b; --r:#c62828; --o:#ef6c00; }
+* { box-sizing:border-box; }
+body { margin:0; font:22px/1.4 system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+header { display:flex; justify-content:space-between; align-items:center; padding:12px 16px; background:#1a237e; color:#fff; }
+h1 { margin:0; font-size:1.4rem; }
+header button { font-size:1rem; padding:8px 12px; border-radius:10px; border:0; }
+main { max-width:640px; margin:0 auto; padding:16px; }
+.hint, .status { text-align:center; margin:8px 0; }
+.status { min-height:2em; font-weight:600; }
+.mic { display:block; margin:12px auto; width:140px; height:140px; border-radius:50%; border:0;
+  font-size:64px; background:#1a237e; color:#fff; box-shadow:0 6px 16px #0004; }
+.mic.on { background:var(--r); animation:pulse 1s infinite; }
+@keyframes pulse { 50% { transform:scale(1.07); } }
+#typed { width:100%; font-size:1.1rem; padding:12px; border:2px solid #999; border-radius:12px; }
+.samples { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+.samples button { font-size:.85rem; padding:8px 10px; border-radius:20px; border:1px solid #1a237e; background:#fff; }
+section { margin-top:20px; }
+.card { background:#fff; border:3px solid #1a237e; border-radius:16px; padding:14px; margin:10px 0; }
+.card .amt { font-size:2rem; font-weight:800; }
+.card.collect, .card.scam { border-color:var(--r); background:#ffebee; }
+.alert { background:#fff3e0; border-left:8px solid var(--o); padding:10px 14px; margin:8px 0; border-radius:8px; font-weight:600; }
+.alert.red { background:#ffebee; border-color:var(--r); }
+.row { display:flex; gap:12px; }
+.big { flex:1; font-size:1.4rem; padding:18px; border:0; border-radius:16px; color:#fff; font-weight:700; }
+.green { background:var(--g); } .red { background:var(--r); }
+.dots { text-align:center; font-size:2.4rem; letter-spacing:12px; min-height:1.4em; }
+.pad { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.pad button { font-size:2rem; padding:16px; border-radius:14px; border:2px solid #1a237e; background:#fff; }
+#done { background:#e8f5e9; border:3px solid var(--g); border-radius:16px; padding:16px; font-size:1.2rem; }
+#history { padding-left:20px; font-size:1rem; }
+footer { text-align:center; font-size:.8rem; padding:16px; color:#555; }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SurakshaPay – Voice UPI &amp; Scam Shield</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>SurakshaPay</h1>
+  <button id="lang" aria-label="Language">हिंदी / English</button>
+</header>
+<main>
+  <p id="hint" class="hint"></p>
+  <button id="mic" class="mic" aria-label="Speak">🎤</button>
+  <p id="status" class="status" aria-live="polite"></p>
+  <input id="typed" placeholder="Type or dictate here (Wispr Flow works too)…" aria-label="Type request">
+  <div id="samples" class="samples"></div>
+
+  <section id="plan" hidden>
+    <h2 id="planTitle"></h2>
+    <div id="cards"></div>
+    <div id="alerts"></div>
+    <div class="row">
+      <button id="yes" class="big green"></button>
+      <button id="no" class="big red"></button>
+    </div>
+  </section>
+
+  <section id="pin" hidden>
+    <h2 id="pinTitle"></h2>
+    <div id="dots" class="dots"></div>
+    <div id="pad" class="pad"></div>
+  </section>
+
+  <section id="done" hidden></section>
+  <section><h3 id="histTitle"></h3><ul id="history"></ul></section>
+</main>
+<footer>Demo only – no real money moves. Demo PIN: 1234.</footer>
+<script src="caller.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
